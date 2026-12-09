@@ -105,10 +105,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vũ Văn Chủ
+- Mã học viên: 2A202603873
+- Lớp: H201 · Track 1 · AI Business & Product
+- Nhóm: HaiConVit
+- Thành viên nhóm: Đào Quang Huy; Vũ Văn Chủ
+- Repo trao đổi của nhóm: https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap
+- Sản phẩm AI: Trợ lý hỗ trợ nhân viên phòng vé xe khách liên tỉnh đọc tin nhắn, trích thông tin đặt vé và soạn câu hỏi khi thiếu dữ liệu.
 
 | Nhiệm vụ | File |
 |---|---|

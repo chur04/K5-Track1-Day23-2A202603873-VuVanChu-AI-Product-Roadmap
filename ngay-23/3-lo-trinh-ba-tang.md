@@ -1,21 +1,17 @@
-# 4 · Bảng Bây giờ / Tiếp theo / Sau này
+﻿# 4 · Lộ trình ba tầng
 
-> Điền theo [Nhiệm vụ 4](../docs/07-nhiem-vu-4-lo-trinh.md). Mỗi tầng 1–2 việc lấy từ [danh sách việc](1-danh-sach-viec.md) và [các mức tự động](2-muc-tu-dong.md).
->
-> - **Bây giờ (0–3 tháng):** cam kết, có ngày giao. Đủ **8/8 dòng**.
-> - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
-> - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
+Ngày 0 dự kiến 14/12/2026. Cỡ thử là 3 nhà xe, ước lượng 180 yêu cầu/ngày, cần kiểm lại. Mốc chuyển mức là ngày xét quyết định chứ không bảo đảm tự động được bật.
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Xác minh tuân thủ và lập nhật ký; thử phiếu nháp Mức 0, xây tập phát triển và tập giữ kín, cải thiện prompt; phỏng vấn 10 nhà xe | Nếu đủ điều kiện, cho AI hỏi lại tự động ở Mức 1 và chuẩn bị đánh giá Mức 2 | Chạy bóng chức năng giữ chỗ, sau đó cân nhắc kết nối phần mềm; hỏi đáp chung xem xét mua |
+| 2. Giả thuyết | Phiếu nháp được duyệt có thể giảm thời gian phản hồi; một phần nhà xe sẵn lòng trả phí | Câu hỏi đúng trường thiếu giúp khách bổ sung nhanh, không làm khiếu nại tăng | Việc nối lịch và chỗ trống có thể giúp giữ chỗ thuận tiện mà không làm tăng sai sót |
+| 3. Chỉ số và ngưỡng | Trên ≥ 500 ca giữ kín: ≥ 85% ca đạt, ≥ 95% trường đúng, 0 lỗi nghiêm trọng; thời gian phản hồi giảm ≥ 40% so với nền 4 tuần; ≥ 3/10 nhà xe đồng ý trả ≥ 1.000 đ/yêu cầu | ≥ 60% yêu cầu thiếu được bổ sung trong 10 phút; khiếu nại < 1%; trường đúng ≥ 97% trên ≥ 1.000 ca | Chạy bóng ≥ 3.000 ca với 0 đề xuất sai; mục tiêu sau cổng ≥ 30% yêu cầu tự giữ |
+| 4. Mức tự động | Mức 0, xét lên Mức 1 nếu qua cổng và sau cao điểm Tết | Từ Mức 1, chỉ xét Mức 2 khi đủ điều kiện | Từ Mức 2, thử Mức 3 khi có API và bằng chứng |
+| 5. Cổng đánh giá | Ngày 75: ≥ 500 ca giữ kín, ≥ 85% ca đạt, ≥ 95% trường đúng, 0 lỗi nghiêm trọng, sửa < 15% trên ≥ 500 yêu cầu thật; trưởng nhóm sản phẩm và quản lý phòng vé ký | ≥ 1.000 ca giữ kín: ≥ 97% trường đúng, ≥ 95% trạng thái đúng, 0 lỗi nghiêm trọng; khiếu nại < 1% trong 4 tuần, người duyệt bắt ≥ 90% ca sai; trưởng nhóm và phụ trách tuân thủ ký | ≥ 3.000 ca chạy bóng không đề xuất sai; giám đốc sản phẩm và chủ nhà xe ký; theo dõi so sánh ≥ 8 tuần sau bật |
+| 6. Điều kiện cần | Đồng ý và căn cứ xử lý dữ liệu được xác minh; 200 ca phát triển và 500 ca giữ kín; nhật ký che dữ liệu, lưu 90 ngày; 1 người trực mỗi ca 6h–23h, thêm 1 người trong 14 ngày Tết; 1 kỹ sư AI, quản lý phòng vé 4 giờ/tuần | Có nút dừng, người nhận chuyển ca, bộ đề 1.000 ca và phân loại rủi ro đã xác minh | Được nhà xe cấp API lịch/chỗ trống, đối soát hằng ngày và đánh giá lại rủi ro giao dịch |
+| 7. Căn cứ kinh tế | Dự toán 90 ngày khoảng 84 triệu đ vận hành, gồm 79,56 triệu đ giờ trực và khoảng 4,37 triệu đ mô hình/hạ tầng; chưa gồm kỹ sư và tích hợp. Bảng đơn vị ước tính Mức 0 biên 15%, Mức 1 37%. Day 21 v1 mới đạt 16/24 ca, 94,0% trường và có 4 lỗi nghiêm trọng nên cần duy trì người duyệt trong giai đoạn đầu | Mức 2 ước tính biên 65% ở giá 1.200 đ/yêu cầu khi công suất đủ; nếu giá 1.000 đ cần xem lại cách vận hành và giá | Mức 3 ước tính 74% theo bảng đơn vị; chỉ cân nhắc khi tích hợp và vận hành vẫn phù hợp mục tiêu biên ≥ 60% |
+| 8. Điều kiện dừng | NẾU ngày 75 trên ≥ 500 ca giữ kín có < 80% ca đạt hoặc ≥ 1 lỗi nghiêm trọng, hoặc trên ≥ 500 yêu cầu thật có > 30% phiếu cần sửa, THÌ không bật Mức 1 và thu hẹp phạm vi. Nếu chưa đạt cổng nhưng chưa chạm ngưỡng dừng hoặc thiếu mẫu: giữ Mức 0, xét lại ngày 90 trong trần. Nếu chạm 84 triệu đ vận hành trước ngày 90: dừng thử. Nếu < 3/10 nhà xe đồng ý trả ≥ 1.000 đ vào ngày 75: dừng mở rộng và sửa giá | Nếu khiếu nại > 1% trong 2 tuần liên tiếp, hoặc có tin tự gửi bịa giá, giờ, hay xác nhận đã đặt: lùi về Mức 0 ngay và xét lại cổng | Không có API hoặc tính năng miễn phí phù hợp thay thế thì không tự xây giữ chỗ; cân nhắc tích hợp |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: ngày 21 (04/01/2027) dự kiến bật Mức 0 sau khi xác minh điều kiện; ngày 45 (28/01) giao 200 ca phát triển; ngày 60 (12/02) có prompt và kiểm tra sơ bộ; ngày 70 (22/02) hoàn thành 500 ca giữ kín; ngày 75 (27/02) xét cổng Mức 1.
+- Ngày ra quyết định của tầng Tiếp theo: ngày 90 (14/03/2027) xét mở rộng hoặc xét lại cổng; ngày 150 (13/05/2027) quyết định có lên Mức 2.
